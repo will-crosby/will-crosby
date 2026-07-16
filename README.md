@@ -40,7 +40,7 @@ Multi-tenant driver incentive platform for the trucking industry - React 19, Nod
 <br>
 Serverless food ordering & delivery backend - 3-microservice architecture on AWS Lambda + API Gateway + DynamoDB
 <br><br>
-<strong><a href="https://github.com/will-crosby/ultralytics4070">ByteTrack vs. BoT-SORT</a></strong>
+<strong><a href="https://github.com/will-crosby/ByteTrack-vs-BoT-SORT/blob/main/ByteTrack-vs-BoT-SORT.pdf">ByteTrack vs. BoT-SORT</a></strong>
 <br>
 Comparative benchmarking study of multi-object tracking algorithms on MOT17/MOT20, paired with YOLO
 <br><br>
